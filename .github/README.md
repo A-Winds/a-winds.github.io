@@ -1,3 +1,3 @@
 # A-Windsのほーむぺーじ
-![thumb](/img/top_img.webp)
+![thumb](/public/img/top_img.webp)
 A-Windsのホームページのリポジトリです。<br>

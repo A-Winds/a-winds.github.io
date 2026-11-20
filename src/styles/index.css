@@ -565,7 +565,7 @@ label, input, textarea, button {
   cursor: pointer;
   box-shadow: var(--shadow-search-bar);
   transition: box-shadow .1s;
-  transition: color 0.3s;
+  transition: color 0.2s;
 }
 #clear-search:hover {
   background: var(--color-search-bar-button-hover);
@@ -582,7 +582,7 @@ label, input, textarea, button {
   cursor: pointer;
   box-shadow: var(--shadow-search-bar);
   transition: box-shadow .1s;
-  transition: color 0.1s;
+  transition: color 0.2s;
 }
 .controls button:hover {
   background: var(--color-search-bar-button-hover);
@@ -643,7 +643,7 @@ label, input, textarea, button {
 .concerts a {
   color: var(--color-text);
   text-decoration: none;
-  transition: color 1.0s;
+  transition: color 0.2s;
 }
 .concerts a:hover {
   color: #ea2f2fff;
@@ -739,7 +739,7 @@ label, input, textarea, button {
 .detail-row a {
   color: var(--color-text);
   text-decoration: none;
-  transition: color 1.0s;
+  transition: color 0.2s;
 }
 .detail-row a:hover {
   color: var(--color-link-hover);
